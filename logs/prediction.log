@@ -208,3 +208,9 @@
 2026-12-03 03:28:44,507 - prediction - INFO - Prediction history updated with actuals.
 2026-12-04 04:59:56,913 - prediction - INFO - Prediction history updated with actuals.
 2026-12-07 14:45:22,389 - prediction - INFO - Prediction history updated with actuals.
+2026-12-08 15:13:09,354 - prediction - INFO - Prediction history updated with actuals.
+2026-12-08 15:13:09,909 - prediction - INFO - Training models for BANDHANBNK.NS
+2026-12-08 15:13:14,355 - prediction - INFO - Training models for ADANIPOWER.NS
+2026-12-08 15:13:18,803 - prediction - INFO - Training models for WSTCSTPAPR.NS
+2026-12-08 15:13:23,373 - prediction - INFO - Training models for RELINFRA.NS
+2026-12-08 15:13:27,386 - prediction - INFO - Training models for GOLDBEES.NS
