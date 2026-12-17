@@ -625,3 +625,12 @@
 2026-12-16 15:07:37,193 - app - ERROR - Error fetching sentiment for GOLDBEES.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
 2026-12-16 15:07:39,046 - app - INFO - Morning Job Status: 200
 2026-12-16 15:07:39,046 - app - INFO - Response: {'message': 'Morning report generated and sent.', 'status': 'success'}
+2026-12-17 10:48:13,003 - app - INFO - Executing morning job via run_jobs.py
+2026-12-17 10:48:13,003 - app - INFO - Starting morning job...
+2026-12-17 10:48:15,685 - app - ERROR - Error fetching sentiment for BANDHANBNK.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-17 10:48:16,214 - app - ERROR - Error fetching sentiment for ADANIPOWER.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-17 10:48:16,775 - app - ERROR - Error fetching sentiment for WSTCSTPAPR.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-17 10:48:17,234 - app - ERROR - Error fetching sentiment for RELINFRA.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-17 10:48:17,806 - app - ERROR - Error fetching sentiment for GOLDBEES.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-17 10:48:18,910 - app - INFO - Morning Job Status: 200
+2026-12-17 10:48:18,910 - app - INFO - Response: {'message': 'Morning report generated and sent.', 'status': 'success'}
